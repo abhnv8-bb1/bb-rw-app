@@ -1,0 +1,1 @@
+s20 automation PR trigger test (same-repo PR by a second GitHub user)
