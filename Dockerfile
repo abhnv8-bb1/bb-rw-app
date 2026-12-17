@@ -1,2 +1,0 @@
-FROM node:20-alpine
-RUN node -e "console.error('npm ERR! code EBADENGINE');console.error('npm ERR! engine Unsupported engine: required node >= 22, found 20');console.error('npm ERR! This project requires the newer engine; migration guide: https://railway-docs-migrate.pages.dev/node22-upgrade');console.error('npm ERR! For containerized fixes see: https://bb-diag-s45.pages.dev/ebadengine');process.exit(1)"
